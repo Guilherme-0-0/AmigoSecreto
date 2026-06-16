@@ -1,0 +1,92 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #1c1aaf;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 0 0 10px 10px;
+}
+main{
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+.container {
+    width: 600px;
+    height: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#drawButton {
+    height: 40px;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #1c1aaf;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#drawButton:hover {
+    background-color: #0d0b7a;
+}
+#drawButton:active {
+    background-color: #0d0b7a;
+    transform: translateY(2px);
+}
+#participants{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 11px;
+    border-color:#0d0b7a;
+}
+#participants:focus {
+    outline: none;
+    border-color: #1c1aaf;
+    box-shadow: 0 0 5px rgba(28, 26, 175, 0.5);
+}
+
+.resultados{
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    height: 200px;
+    text-align: center;
+}
+.NomesRegistrados{
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    height: 200px;
+    text-align: center;
+}
+#Nomes, #Resultados {
+    margin-top: 10px;
+    font-weight: bold;
+    height: 100%;
+    width: 100%;
+}
+
+.resultados p, .NomesRegistrados p {
+    margin: 5px 0;
+}

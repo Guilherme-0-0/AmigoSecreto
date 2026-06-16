@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amigo Secreto</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="reset.css">
+</head>
+<body>
+    <header>
+        <div class="topbar">
+            <div id="texto"><h1>Amigo Secreto</h1></div>
+        </div>
+    </header> 
+    <main>
+        <div class="container">
+            <div class="form-group">
+                <label for="participants">Participantes:</label>
+                <input type="text" id="participants" placeholder="Digite os nomes separados por vírgula">
+            </div>
+            <button id="drawButton">Sortear</button>
+            <div id="result"></div>
+        </div>
+        <div class="containerLateralComResultados">
+            <div class="form-group">
+                <label for="NomesRegistrados">Nomes Registrados</label>
+                <div class="NomesRegistrados">
+                    <div id="Nomes"></div>
+                </div>
+                <br>
+                <label for="resultados">Resultados</label>
+                 <div class="resultados">
+                        <div id="Resultados"></div>
+                 </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
